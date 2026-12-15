@@ -2,6 +2,15 @@
 
 Sito di Percy Studio (https://www.percystudio.it), con la pagina di *Le Tavole di Ashan*, la privacy policy e la pagina tester. Italiano e inglese. Statico, servito da GitHub Pages dal ramo `main`.
 
+## Marchio (dal 15 dicembre 2026)
+
+Manuel ha unificato marchio e social sotto **Percy Studio**: questo sito è la casa dello studio, PercyStudioShop è la sua bottega su Etsy, Tarot Battle e Le Tavole di Ashan sono giochi dello studio. **Percy**, il maghetto col cappello viola e il d20 d'oro, è il volto di tutto e prende il posto del monogramma P anche qui.
+
+- **Il restyling si fa dopo il lancio del 22 dicembre**: fino ad allora il sito resta com'è (monogramma P, verde acqua, Familjen Grotesk e Source Serif 4), per non toccare nulla durante il conto alla rovescia.
+- Cosa cambierà, da proporre a Manuel prima di farlo: Percy in testa alla pagina e come favicon, colori e caratteri della bibbia di brand (`assets/palette/` e `docs/BRAND_BIBLE.md` di `percystudio-brand`), slogan allineato a «Games with a story inside. Figures you can hold.» (oggi «Logic games with a story inside»), un link alla bottega Etsy.
+- Riferimento unico: il repository privato della bibbia di brand `teologoeretico1975/percystudio-brand` (<https://github.com/teologoeretico1975/percystudio-brand>): gerarchia e regole nel `README.md`, colori e caratteri in `assets/palette/` (`palette.css` pronto da usare), loghi e Percy (anche favicon) in `assets/`. Per il restyling i file si prendono da lì.
+- I link al sito si scrivono sempre con `www`.
+
 ## Struttura
 
 ```
