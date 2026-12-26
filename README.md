@@ -6,7 +6,7 @@ Sito di Percy Studio (https://www.percystudio.it), con la pagina di *Le Tavole d
 
 Manuel ha unificato marchio e social sotto **Percy Studio**: questo sito è la casa dello studio, PercyStudioShop è la sua bottega su Etsy, Tarot Battle e Le Tavole di Ashan sono giochi dello studio. **Percy**, il maghetto col cappello viola e il d20 d'oro, è il volto di tutto e prende il posto del monogramma P anche qui.
 
-- **Il restyling si fa dopo il lancio del 22 dicembre**: fino ad allora il sito resta com'è (monogramma P, verde acqua, Familjen Grotesk e Source Serif 4), per non toccare nulla durante il conto alla rovescia.
+- **Stato al 26 dicembre 2026**: Tarot Battle è uscito il 22 dicembre e la home (IT e EN) ha il pulsante «Gioca su itch.io». Il restyling con Percy non è ancora partito: il sito resta com'è (monogramma P, verde acqua, Familjen Grotesk e Source Serif 4) ed è previsto per gennaio, da proporre a Manuel prima di farlo. Contatti su info@percystudio.it, privacy su privacy@percystudio.it.
 - Cosa cambierà, da proporre a Manuel prima di farlo: Percy in testa alla pagina e come favicon, colori e caratteri della bibbia di brand (`assets/palette/` e `docs/BRAND_BIBLE.md` di `percystudio-brand`), slogan allineato a «Games with a story inside. Figures you can hold.» (oggi «Logic games with a story inside»), un link alla bottega Etsy.
 - Riferimento unico: il repository privato della bibbia di brand `teologoeretico1975/percystudio-brand` (<https://github.com/teologoeretico1975/percystudio-brand>): gerarchia e regole nel `README.md`, colori e caratteri in `assets/palette/` (`palette.css` pronto da usare), loghi e Percy (anche favicon) in `assets/`. Per il restyling i file si prendono da lì.
 - I link al sito si scrivono sempre con `www`.
